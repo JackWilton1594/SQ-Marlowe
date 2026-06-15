@@ -1,4 +1,4 @@
-# SQ-Marlowe data
+# Data associated with "Re-integrating Marlowe and Shakespeare."
 
 This repository contains data associated with Brett Greatley-Hirsch and Rory Loughnane, “Re-integrating Marlowe and Shakespeare”, _Shakespeare Quarterly_ (forthcoming). For more information, please consult the published article.
 

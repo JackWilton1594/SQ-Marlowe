@@ -1,6 +1,6 @@
 # Data associated with "Re-integrating Marlowe and Shakespeare."
 
-This repository contains data associated with Brett Greatley-Hirsch and Rory Loughnane, “Re-integrating Marlowe and Shakespeare”, _Shakespeare Quarterly_ (forthcoming). For more information, please consult the published article.
+This repository contains data associated with Brett Greatley-Hirsch and Rory Loughnane, “Re-integrating Marlowe and Shakespeare: Canon, Collaboration, and _Edward III_”, _Shakespeare Quarterly_ 77.4 (2026). For more information, please consult the published article.
 
 The data is released under a [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 
